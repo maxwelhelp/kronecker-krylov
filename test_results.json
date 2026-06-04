@@ -1,0 +1,24 @@
+[
+  {
+    "d": 256,
+    "d_sqrt": 16,
+    "naive_ms": 0.1138,
+    "kron_ms": 0.1432,
+    "kron_approx_error": 0.7473,
+    "result_error": 0.7458,
+    "compression": 128.0,
+    "speedup_theoretical": 8.0,
+    "speedup_actual": 0.8
+  },
+  {
+    "d": 1024,
+    "d_sqrt": 32,
+    "naive_ms": 0.0641,
+    "kron_ms": 0.1204,
+    "kron_approx_error": 0.7267,
+    "result_error": 0.7058,
+    "compression": 512.0,
+    "speedup_theoretical": 16.0,
+    "speedup_actual": 0.5
+  }
+]
